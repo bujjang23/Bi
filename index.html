@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAKAMOTO DAYS RANDOM</title>
+<script>
+(() => {
+  const characters = [
+    "사카모토 타로",
+    "아사쿠라 신",
+    "루 샤오탕",
+    "마시모 헤이스케",
+    "나구모",
+    "시시바",
+    "오사라기",
+    "가쿠(사카모토 데이즈)",
+    "우즈키(사카모토 데이즈)",
+    "아카오 리온",
+    "아카오 아키라",
+    "마후유(사카모토 데이즈)",
+    "세바(사카모토 데이즈)",
+    "카시마(사카모토 데이즈)",
+    "쿠마노미",
+    "요츠무라",
+    "타카무라(사카모토 데이즈)",
+    "카나구리",
+    "킨다카",
+    "토라마루",
+    "클럽 잼",
+    "하루마",
+    "아타리"
+  ];
+  const chosen = characters[Math.floor(Math.random() * characters.length)];
+  window.location.replace("https://namu.wiki/w/" + encodeURIComponent(chosen));
+})();
+</script>
+</head>
+<body></body>
+</html>
